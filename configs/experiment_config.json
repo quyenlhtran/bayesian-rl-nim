@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "output_root": "results",
+  "run_name": null,
+  "n_values": [2, 4, 5, 10, 15, 20, 25, 30, 40, 50],
+  "max_pile_size": 10,
+  "num_episodes": 4000,
+  "num_samples": 4000,
+  "burn_in": 1000,
+  "thin": 10,
+  "parallel_chains": 64,
+  "explore_eps": 0.10,
+  "eval_games": 1000,
+  "feature_experiments": ["full", "no_exact_nimsum", "no_nim_information"],
+  "prior_configs": [
+    {"name": "normal_zero", "type": "normal", "mean": 0.0, "std": 2.0},
+    {"name": "normal_positive_mean", "type": "normal", "mean": 50.0, "std": 2.0},
+    {"name": "normal_negative_mean", "type": "normal", "mean": -50.0, "std": 2.0},
+    {"name": "wide_normal_zero", "type": "normal", "mean": 0.0, "std": 10.0},
+    {"name": "half_normal_positive", "type": "half_normal", "std": 2.0},
+    {"name": "truncated_normal", "type": "truncated_normal", "mean": 0.0, "std": 2.0, "lower": -5.0, "upper": 5.0}
+  ]
+}

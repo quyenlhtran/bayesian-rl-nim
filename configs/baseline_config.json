@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "bayesian_run_dir": "results/<replace_with_run_name>",
+  "output_dir": "results/baseline_results",
+  "num_eval_games": 1000,
+  "q_learning_episodes": 4000,
+  "feature_set": "full",
+  "prior": "normal_zero",
+  "methods": [
+    "Bayesian MCMC",
+    "Random",
+    "Greedy reduction",
+    "Nim-sum optimal",
+    "Tabular Q-learning",
+    "Minimax",
+    "Alpha-beta pruning"
+  ]
+}
